@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 248" width="1200" height="248" fill="none">
+  <defs>
+    <linearGradient id="orgBgL" x1="0" y1="0" x2="1200" y2="248" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="65%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#ECFDF5"/>
+    </linearGradient>
+    <radialGradient id="orgGlowL" cx="1000" cy="40" r="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D9468" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#0D9468" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="orgLogoL" x1="0" y1="0" x2="52" y2="52" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#0D9468"/>
+    </linearGradient>
+    <pattern id="orgDotsL" x="0" y="0" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#CBD5E1" fill-opacity="0.5"/>
+    </pattern>
+  </defs>
+
+  <rect x="1" y="1" width="1198" height="246" rx="18" fill="url(#orgBgL)" stroke="#E5E7EB" stroke-width="1.5"/>
+  <rect x="1" y="1" width="1198" height="246" rx="18" fill="url(#orgDotsL)"/>
+  <rect x="1" y="1" width="1198" height="246" rx="18" fill="url(#orgGlowL)"/>
+
+  <g transform="translate(56, 44)">
+    <rect x="0" y="0" width="50" height="50" rx="13" fill="url(#orgLogoL)"/>
+    <text x="25" y="34" text-anchor="middle" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="26" font-weight="700">C</text>
+
+    <text x="68" y="24" fill="#18181B" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', sans-serif" font-size="28" font-weight="700" letter-spacing="-0.6">corpdock-ai</text>
+    <rect x="242" y="4" width="112" height="24" rx="12" fill="#ECFDF5" stroke="#A7F3D0"/>
+    <text x="298" y="20" text-anchor="middle" fill="#047857" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600">OPEN SOURCE</text>
+    <text x="68" y="46" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="13.5">Pragmatic, Self-Hosted Enterprise AI Agent Infrastructure</text>
+
+    <text x="0" y="102" fill="#18181B" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="22" font-weight="700">把企业级 AI Agent、IM 协作网关与认证备考工具做成开箱即用的开源底座</text>
+    <text x="0" y="130" fill="#52525B" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14.5">聚焦轻量私有部署、数据权限边界与零云端中转 · Go / TypeScript / Kotlin / Docker</text>
+
+    <g transform="translate(0, 148)">
+      <rect x="0" y="0" width="176" height="30" rx="15" fill="#FFFFFF" stroke="#E4E4E7"/>
+      <circle cx="16" cy="15" r="3.5" fill="#0D9468"/>
+      <text x="28" y="19.5" fill="#3F3F46" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="12.5" font-weight="500">CorpDock 企坞工作台</text>
+
+      <rect x="188" y="0" width="176" height="30" rx="15" fill="#FFFFFF" stroke="#E4E4E7"/>
+      <circle cx="204" cy="15" r="3.5" fill="#0D9468"/>
+      <text x="216" y="19.5" fill="#3F3F46" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="12.5" font-weight="500">DockBridge 无障碍网关</text>
+
+      <rect x="376" y="0" width="214" height="30" rx="15" fill="#FFFFFF" stroke="#E4E4E7"/>
+      <circle cx="392" cy="15" r="3.5" fill="#0D9468"/>
+      <text x="404" y="19.5" fill="#3F3F46" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif" font-size="12.5" font-weight="500">FDE / TCCP 开源刷题系统</text>
+    </g>
+  </g>
+</svg>
