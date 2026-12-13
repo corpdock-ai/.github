@@ -34,4 +34,4 @@
 ### 参与共建 & 联系我们
 
 - 有功能建议或部署疑问，欢迎直接在对应仓库的 **Issues / Discussions** 交流。
-- 发起人与核心维护者：**[Leo.chen (@leo-chen-ai)](https://github.com/leo-chen-ai)**（Email: [373471664@qq.com](mailto:373471664@qq.com)）
+- 项目维护者：**[Leo.chen (@leo-chen-ai)](https://github.com/leo-chen-ai)**（Email: [373471664@qq.com](mailto:373471664@qq.com)）
